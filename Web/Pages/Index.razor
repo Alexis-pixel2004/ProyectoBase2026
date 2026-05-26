@@ -1,0 +1,23 @@
+﻿@layout LoginLayout
+@inherits IndexViewModel
+@page "/"
+<ComponenteMensaje @ref=@componenteMensaje />
+<center>
+    <img src="/imgs/logo.png" style="width:150px" />
+    <h1>Titulo</h1>   <br />
+</center>
+<div class="row">
+    <div class="col-4"></div>
+    <div class="col-4">
+        <RadzenCard>
+            <center>
+                Email:<br />
+                <RadzenTextBox @bind-Value=@email /> <br />
+                Contraseña<br />
+                <RadzenPassword @bind-Value=@password /> <br />    <br />
+                <RadzenButton Text="Iniciar Sesión" Click=@Login IsBusy="@bussy" />
+            </center>
+        </RadzenCard>
+    </div>
+    <div class="col-4"></div>
+</div>

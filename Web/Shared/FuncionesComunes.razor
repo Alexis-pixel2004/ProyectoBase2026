@@ -1,0 +1,43 @@
+﻿@code {
+
+    public List<T> CargarArchivoCSV<T>(InputFileChangeEventArgs e) where T : class
+    {
+        if (e.File is not null)
+        {
+            var file = e.File;
+            var config = new CsvConfiguration(System.Globalization.CultureInfo.InvariantCulture)
+                {
+                    HasHeaderRecord = true
+                };
+            using (var reader = new StreamReader(file.OpenReadStream()))
+            using (var csv = new CsvReader(reader, System.Globalization.CultureInfo.InvariantCulture))
+            {
+                List<T> datos = csv.GetRecords<T>().ToList();
+                return datos;
+            }
+
+        }
+        else
+        {
+            return null;
+        }
+    }
+
+    public async Task DescargarCSV<T>(List<T> datos, string nombreArchivo) where T : class
+    {
+        var config = new CsvConfiguration(System.Globalization.CultureInfo.InvariantCulture)
+            {
+                HasHeaderRecord = true
+            };
+        using (var memoryStream = new MemoryStream())
+        using (TextWriter textWriter = new StreamWriter(memoryStream))
+        using (var csv = new CsvWriter(textWriter, config))
+        {
+            await csv.WriteRecordsAsync(datos);
+            textWriter.Flush();
+            memoryStream.Seek(0, SeekOrigin.Begin);
+            using var streamRef = new DotNetStreamReference(memoryStream);
+            await js.InvokeVoidAsync("downloadFileFromStream", nombreArchivo, streamRef);
+        }
+    }
+}

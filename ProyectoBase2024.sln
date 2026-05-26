@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "COMMON", "COMMON\COMMON.csproj", "{62C54310-640D-47B5-B9DC-F12D919AB51E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BIZ", "BIZ\BIZ.csproj", "{3FC9990E-961C-48E2-A6F9-37B867432673}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiModels", "WebApiModels\WebApiModels.csproj", "{2B51B4B7-B98C-4135-8C47-DE5788BCEBB9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Web", "Web\Web.csproj", "{198E1843-20DD-4390-9E8F-8E92325369DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi", "WebApi\WebApi.csproj", "{5673AAF3-4A27-49FD-80ED-249B709A95FB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		G:\Mi unidad\ITESHU\ITESHU\Logos ITESHU\ITESHU_R.jpg = G:\Mi unidad\ITESHU\ITESHU\Logos ITESHU\ITESHU_R.jpg
+		LICENSE = LICENSE
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62C54310-640D-47B5-B9DC-F12D919AB51E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62C54310-640D-47B5-B9DC-F12D919AB51E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62C54310-640D-47B5-B9DC-F12D919AB51E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62C54310-640D-47B5-B9DC-F12D919AB51E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FC9990E-961C-48E2-A6F9-37B867432673}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FC9990E-961C-48E2-A6F9-37B867432673}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FC9990E-961C-48E2-A6F9-37B867432673}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FC9990E-961C-48E2-A6F9-37B867432673}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B51B4B7-B98C-4135-8C47-DE5788BCEBB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B51B4B7-B98C-4135-8C47-DE5788BCEBB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B51B4B7-B98C-4135-8C47-DE5788BCEBB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B51B4B7-B98C-4135-8C47-DE5788BCEBB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{198E1843-20DD-4390-9E8F-8E92325369DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{198E1843-20DD-4390-9E8F-8E92325369DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{198E1843-20DD-4390-9E8F-8E92325369DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{198E1843-20DD-4390-9E8F-8E92325369DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5673AAF3-4A27-49FD-80ED-249B709A95FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5673AAF3-4A27-49FD-80ED-249B709A95FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5673AAF3-4A27-49FD-80ED-249B709A95FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5673AAF3-4A27-49FD-80ED-249B709A95FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6BB983B7-C133-4DC2-8E27-91202BE6EE38}
+	EndGlobalSection
+EndGlobal

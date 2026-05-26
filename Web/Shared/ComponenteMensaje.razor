@@ -1,0 +1,39 @@
+﻿@inject DialogService DialogService
+@code {
+    public async Task MostrarMensaje(string mensaje, bool hayError = false)
+    {
+        var result = await DialogService.OpenAsync("Mini Punto de Venta", ds =>
+    @<RadzenStack Gap="1.5rem">
+        <div class="row">
+            <div class="col-2">
+                @if (hayError)
+            {
+                <RadzenImage Path="imgs/error.png" Style="width: 32px" />
+            }
+            else
+            {
+                <RadzenImage Path="imgs/ok.png" Style="width: 32px" />
+
+            }
+            </div>
+            <div class="col-10">
+                <p>@mensaje</p>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col-10"></div>
+            <div class="col-2">
+                <RadzenButton Text="Ok" Click="() => ds.Close(true)" Style="width: 80px;" />
+            </div>
+        </div>
+    </RadzenStack>
+    );
+    }
+
+    public async Task<bool> MuestraConfirmacion(string mensaje)
+    {
+        var result = await DialogService.Confirm(mensaje, "Entradas y salidas", new ConfirmOptions() { OkButtonText = "Sí", CancelButtonText = "No" });
+        return result.Value;
+    }
+}

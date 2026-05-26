@@ -1,0 +1,32 @@
+﻿@using System.Net.Http
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@using Microsoft.AspNetCore.Components.Forms
+@using Microsoft.AspNetCore.Components.Routing
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.AspNetCore.Components.Web.Virtualization
+@using Microsoft.JSInterop
+@using Web
+@using Web.Shared
+@using Web.Helpers
+@using Web.ViewModels
+@using Web.Services
+
+@using Radzen
+@using Radzen.Blazor
+@using BlazorInputFile
+
+
+
+@using BIZ
+@using BIZ.Managers
+
+@using CsvHelper
+@using CsvHelper.Configuration
+
+@inject NavigationManager NavigationManager
+@inject IJSRuntime js
+@inject SessionState session
+@inject DialogService dialogService
+@inject IFileUpload fileUpload
+@inject ReportsService ReportsService

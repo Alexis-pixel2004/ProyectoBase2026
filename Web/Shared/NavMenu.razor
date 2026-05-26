@@ -1,0 +1,67 @@
+﻿@inject NavigationManager Navigation
+<div class="top-row ps-2 navbar navbar-dark">
+    <div class="container-fluid">
+        <button title="Navigation menu" class="navbar-toggler" @onclick="ToggleNavMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="@NavMenuCssClass nav-scrollable" @onclick="ToggleNavMenu">
+    <nav class="flex-column" style="min-width: 250px;">
+        <div class="nav-item px-3">
+            <NavLink class="nav-link transparent-menu-item" href="/Home" Match="NavLinkMatch.All">
+                <span class="oi oi-home" aria-hidden="true"></span> Home
+            </NavLink>
+        </div>
+        <style>
+            .transparent-menu-item {
+                background-color: transparent !important;
+                --rz-panel-menu-item-background-color: transparent !important;
+                font-family: sans-serif;
+                color: white;
+                font-weight: normal;
+            }
+
+                .transparent-menu-item:hover {
+                    background-color: rgba(255, 255, 255, 0.1) !important;
+                }
+        </style>
+
+        <RadzenPanelMenu class="nav-scrollable nav-item px-3 flex-column" Style="background-color: transparent !important; --rz-panel-menu-item-background-color: transparent !important;">
+
+
+
+            <RadzenPanelMenuItem Text="Salir" Icon="exit_to_app" class="navbar-dark" Style="background-color: transparent !important; --rz-panel-menu-item-background-color: transparent !important;" Click="@CerrarSesion">
+            </RadzenPanelMenuItem>
+        </RadzenPanelMenu>
+
+
+    </nav>
+</div>
+}
+@code {
+    private bool collapseNavMenu = true;
+
+    private string? NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    protected override void OnInitialized()
+    {
+        base.OnInitialized();
+        // if (session.TutorConectado == null && session.PersonalConectado == null)
+        // {
+        //     Navigation.NavigateTo("/");
+        // }
+    }
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+
+    public void CerrarSesion()
+    {
+        session.CerrarSesion(Navigation);
+    }
+}
+
